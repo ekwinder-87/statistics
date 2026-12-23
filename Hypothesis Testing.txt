@@ -1,0 +1,16 @@
+"Customer satisfaction decreased"
+H0 (null): Satisfaction >= Previous
+Ha (alternative): Satisfaction < Previous
+Is this one-tailed or two-tailed? One Tailed
+
+"Product weight differs from 10 lbs"
+H0 (null): Weight = 10
+Ha (alternative): Weight != 10
+Is this one-tailed or two-tailed? Two Tailed
+
+"A new teaching method improves test scores"
+H0 (null): new_scores <= old_scores
+Ha (alternative): new_scores > old_scores
+Is this one-tailed or two-tailed? One Tailed
+
+

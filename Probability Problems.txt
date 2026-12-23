@@ -1,0 +1,63 @@
+Sample Space = (HHH, HHT, HTH, TTH, HTT, THT, THH, TTT)
+
+Probability of Heads
+Random Variable		0	1	2	3
+Probability(H)		1/8	3/8	3/8	1/8
+Addition of all these probability will be 1
+
+P(x=0) = 1/8
+Complement of P(x=0)
+P(x >= 1) = 1 - 1/8 = 7/8
+
+A bag contains 5 red balls and 3 blue balls. A ball is selected randomly, and a coin is tossed. What is the probability of selecting a red ball and getting a Tail?
+
+P(A) = 5/8
+P(B) = 1/2
+P(A and B) = P(A) * P(B) = 5/16
+
+A bag contains 5 red balls and 3 blue balls. A ball is selected randomly, and a coin is tossed. What is the probability of either selecting a red ball or getting a Tail?
+P(A or B) = P(A) + P(B) - P(A and B)
+	  = 5/8 + 1/2 - 5/16
+	  = 10/16 + 8/16 - 5/16
+          = 13/16
+
+The probability that it rains tomorrow is 0.4. The probability that a student carries an umbrella is 0.8. Assuming the events are independent, what is the probability that it rains and the student carries an umbrella?
+
+P(rain) = 0.4
+P(umbrella) = 0.8
+P(rain and umbrella) = 0.4 * 0.8 = 0.32
+
+In a class of 40 students, 25 students study Python. Out of these 25 students, 15 are also studying SQL. If a student is selected from those studying Python, what is the probability that the student also studies SQL?
+
+P(SQL|Python) = P(SQL and Python)/P(Python)
+	      = 15/40 / 25/40
+		= 15/25 = 3/5
+
+A group of 100 people were surveyed. 70 people like action movies. Among those who like action movies, 42 also like comedy movies. If a person is selected from those who like action movies, what is the probability that they also like comedy movies?
+
+P(comedy|action) = P(comedy and action) / P(action)
+		 = (42/100) / (70/100)
+		 = 42/70 = 3/5
+
+The marks obtained by students in a mathematics test follow a normal distribution with a mean of 70 and a standard deviation of 10. A student scored 85 marks.
+
+z-score = 85 - 70 / 10 = 1.5
+
+P(X < 85) = 0.93319
+
+The student is performing better than ~ 93% students
+
+Find the percentage of students who score more than 85 marks.
+
+P(X >= 85) = 1 - P(X < 85) = 1 - 0.93319 = 0.0668
+
+The student is among top 6%
+
+Find the percentage of students who score between 70 and 85 marks.
+
+Z-score of 70 = 0
+Z-score of 85 = 1.5
+
+P(Z < 0) = 0.5
+P(Z < 1.5) = 0.93319
+P(0 < z < 1.5) = 0.93319 - 0.5 = 0.43319
